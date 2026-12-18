@@ -1,40 +1,128 @@
 <!doctype html>
 <html lang="en-GB">
-<head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Soulosophy Sessions | Sophie Bryan in Newington, Kent</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Soulosophy Sessions | Sophie Bryan</title>
 <style>
-* {box-sizing:border-box}
-body {overflow-wrap:anywhere;margin:0;background:#faf7ef;color:#123f35;font:1.15rem/1.55 system-ui,sans-serif}
-header,section {padding:2rem max(7vw, (100vw - 68rem)/2)}
-header {font:bold 1.6rem Georgia;border-bottom:1px solid #123f3540}
-section {padding-block:clamp(3rem,7vw,7rem)}
-h1,h2 {font:normal clamp(3.2rem,8vw,7rem)/1 Georgia;letter-spacing:-.055em;margin:0}
-em {color:#782f59}
-h2 {font-size:clamp(2.3rem,5vw,4rem)}
-p {max-width:56ch;margin:1.5rem 0}
-a {display:inline-block;background:#123f35;color:white;padding:.9rem 1.5rem;border-radius:2rem;font-weight:600}
-a:hover {background:#782f59}
-#start {background:#123f35;color:#faf7ef}
-small {display:block;font-weight:bold;letter-spacing:.12em;text-transform:uppercase;color:#e3c98d;margin-bottom:1.4rem}
+*{box-sizing:border-box}
+body{margin:0;background:#faf3eb;color:#361331;font:1.55vw/1.26 Georgia,serif}
+a{color:inherit;text-underline-offset:.45em}
+header,nav,section,footer,.row{display:flex;align-items:center}
+header{height:9.85vw;padding:0 2.6% 0 4.6%;justify-content:space-between}
+nav{gap:2.6vw;font-size:1.36vw}
+nav a{text-decoration:none}
+nav a:hover,nav a:first-child{text-decoration:underline}
+.photo,.hero:before,footer:before{background-image:url(reference.png);background-size:100vw 150vw;background-position:var(--x,0) var(--y,0);background-repeat:no-repeat}
+.logo{display:block;width:25vw;margin-left:-1.5vw}.logo img{display:block;width:100%;height:auto}
+.btn{display:inline-block;background:#004844;color:#fffaf0;padding:.68em 1.65em;text-decoration:none;border:1px solid currentColor;font-weight:bold;font-size:1.4vw}
+nav .btn{padding:.55em 1.2em;font-size:1.3vw}
+.btn:hover{background:#692c51}
+.hero,footer{position:relative;isolation:isolate;background:radial-gradient(ellipse at 48% 60%,#60373e,transparent 52%),#26151b;color:#fff6e9}
+.hero{height:36.8vw;padding:1.4vw 6% 0}
+.hero:before,footer:before{content:"";position:absolute;inset:0;z-index:-1}
+.hero:before{--y:-9.96vw;mask-image:linear-gradient(100deg,transparent 49%,black 56%),linear-gradient(161deg,transparent 58%,black 61%);clip-path:polygon(52% 0,100% 0,100% 100%,0 100%,0 90%,27% 81%,27% 76%,40% 70%,40% 48%,52% 48%)}
+h1,h2,h3,p{margin:0}
+h1,h2{font:italic 5.55vw/.98 'Times New Roman',serif;letter-spacing:-.035em}
+h1:after,footer h2:after{content:'';display:block;width:6.6vw;border-bottom:2px solid #ceaa5e;margin:1.8vw 0}
+p{margin:1.55vw 0 2vw}
+.hero p{color:inherit;font-size:1.85vw;max-width:35vw}
+.hero .btn{font-size:1.56vw}
+#membership{padding:2.1vw 4% 2.1vw 5.7%;gap:5vw}
+.book{flex:none;width:30.4vw;height:21.9vw;--x:-5.75vw;--y:-48.75vw}
+small{display:block;text-transform:uppercase;letter-spacing:.36em;font:bold 1.1vw Arial;letter-spacing:.36em;color:#926422;margin-bottom:.74vw}
+h2{font-size:3.42vw;line-height:1.04}
+section p,article p{color:#170f14}
+.row{gap:3vw;font-size:1.45vw}
+#practices{background:radial-gradient(ellipse,#095953,#003b38);color:#fff6e9;text-align:center;padding:2.3vw 3.6%}
+#practices small{color:#f1bf75}
+.grid{display:grid;grid-template-columns:repeat(6,1fr);gap:1.4vw;margin-top:2vw}
+article{background:#f8efe5;color:#361331;padding-bottom:1.3vw}
+article .photo{height:10.6vw;--y:-82.5vw}
+h3{font:normal 2vw/1.1 'Times New Roman';letter-spacing:-.035em;margin:.75vw 0}
+article p{font-size:1.23vw;margin:0 1vw}
+#events{padding:2.6vw 4%;gap:1.7vw;align-items:stretch}
+#events>div{width:32vw;margin-right:1vw}
+#events h2{font-size:3vw}
+#events article{flex:1;background:#f2e9e0}
+#events .photo{--y:-107.6vw;height:10.2vw}
+#events h3{margin:1.2vw 1vw .7vw}
+#events p{font-size:1.42vw}
+#events .btn{background:transparent;color:inherit}
+#events .btn:hover{background:#eadacb}
+footer{padding:3vw 4% 2vw 48%;background:linear-gradient(115deg,#291025,#50253f);min-height:20vw}
+footer:before{--y:-129.8vw;mask-image:linear-gradient(90deg,black 38%,transparent 47%);background-color:#35182c}
+footer h2{font-size:3.8vw}
+footer p{margin:1vw 0}
+footer h2:after{margin:1.2vw 0}
+@media(max-width:760px){
+body,nav,.row,.btn,nav .btn,.hero .btn,.hero p,article p,#events p{font-size:16px}
+header,section,#events,footer{display:block;height:auto;padding:24px 6%}
+.logo{width:min(62vw,360px);margin:auto}
+nav{flex-wrap:wrap;justify-content:center;gap:14px;margin-top:18px}
+nav a:first-child,nav .btn{display:none}
+.hero{height:auto;padding:32px 6% 48vw}
+.hero:before{inset:auto 0 0;height:45vw;background-size:205vw 307.5vw;background-position:-105vw -32vw;clip-path:none;mask-image:linear-gradient(transparent,black 24%)}
+h1{font-size:10vw}
+h2,#events h2,footer h2{font-size:34px}
+h3{font-size:22px;margin:10px 0}
+.hero p,#events>div{max-width:none;width:auto}
+p{margin:18px 0}
+small{font-size:11px;margin-bottom:10px}
+#membership,#practices{padding:30px 6%}
+.book{zoom:2.8;margin:0 auto 24px}
+.row{flex-wrap:wrap;gap:16px}
+.grid{grid-template-columns:repeat(2,1fr);gap:3vw;margin-top:24px}
+.grid .photo{zoom:2.95}
+article{padding-bottom:16px}
+article p{margin:0 8px}
+#events article{margin-top:18px;min-height:24vw;padding:10px}
+#events .photo{float:left;zoom:2;width:17.7vw;margin-right:7px}
+footer:before{display:none}
+}
+
+.hero:after{content:"NUTRITION";position:absolute;left:78vw;top:10.25vw;width:17vw;line-height:2.95vw;font-size:1.65vw;font-family:Georgia,serif;text-align:center;letter-spacing:.09em;color:#da9c63;background:linear-gradient(120deg,#321f22,#1f1119);transform:rotate(4deg);box-shadow:0 0 .35vw #23151b}
+@media(max-width:760px){
+.hero:after{left:54.900000000000006vw;top:auto;bottom:29.522000000000006vw;width:34.849999999999994vw;line-height:6.047499999999999vw;font-size:3.3824999999999994vw}
+}
 </style>
-</head>
-<body>
-<header>Soulosophy Sessions</header>
+<header id="home">
+<a class="logo" href="#home"><img src="soulosophy-logo.png" alt="The Soulosophy Sessions"></a>
+<nav><a href="#home">Home</a><a href="membership.html">The membership</a><a href="#practices">Explore the practices</a><a href="#events">Upcoming events</a><a href="about.html">About Sophie</a><a class="btn" href="membership.html">Join the membership</a></nav>
+</header>
 <main>
-<section>
-<h1>When did you last take<br> <em>an evening for yourself?</em></h1>
-<p>Join me, Sophie Bryan, for an evening retreat or a private session in Newington, Kent. Explore meditation, yoga or Reiki at your own pace, whether you’re curious about spiritual practice or simply want some quiet.</p>
-<a href="mailto:sophie@sophiebryan.co.uk?subject=Soulosophy%20Sessions">Email Sophie about a session</a>
-</section>
-<section id="start">
-<small>The Soul Studio · Newington, Kent</small>
-<h2>On your own or in company</h2>
-<p>For a one-to-one session, choose a single experience or build a private mini retreat. You might start with gentle yoga, then settle into a guided meditation.</p>
-<p>Prefer to share the evening? My Friday Freedom Retreats bring people together for a few hours of reflection and connection.</p>
-<p>Tell me which you’re drawn to and ask about dates and prices. You can reach me at sophie@sophiebryan.co.uk.</p>
+<section class="hero"><div>
+<h1>A space to explore<br> modern spirituality</h1>
+<p>A membership for curious, conscious people who want to learn, practise and explore spiritual tools for everyday life.</p>
+<a class="btn" href="membership.html">Join the membership</a>
+</div></section>
+<section id="membership">
+<div class="photo book"></div>
+<div><small>The membership</small>
+<h2>Practical learning for mind, body and soul</h2>
+<p>The Soulosophy Sessions bring spiritual practices into everyday life. Learn to read a tarot spread, make time for meditation or try a practice you’ve always been curious about.</p>
+<div class="row"><a class="btn" href="#practices">Discover the practices</a><a href="membership.html#faq">How it works</a></div>
+</div></section>
+<div id="practices">
+<small>Explore the practices</small>
+<h2>A whole-person approach to modern spirituality</h2>
+<div class="grid">
+<article><div class="photo" style="--x:-3.65vw"></div><h3>Tarot</h3><p>Read the cards and explore what their images mean to you.</p></article>
+<article><div class="photo" style="background:center/cover url(nutrition.png)"></div><h3>Nutrition</h3><p>Explore simple ways to make everyday meals more nourishing.</p></article>
+<article><div class="photo" style="--x:-35.25vw"></div><h3>Reiki</h3><p>Get curious about energy work and stillness.</p></article>
+<article><div class="photo" style="--x:-51.05vw"></div><h3>Hypnotherapy</h3><p>Explore habits and beliefs through focused attention.</p></article>
+<article><div class="photo" style="--x:-66.8vw"></div><h3>Yoga</h3><p>Connect movement and breath at your own pace.</p></article>
+<article><div class="photo" style="--x:-82.55vw"></div><h3>Crystals</h3><p>Learn how to choose and care for your crystals.</p></article>
+</div></div>
+<section id="events">
+<div><small>Upcoming events</small><h2>Live sessions, workshops and special experiences</h2>
+<p>Join me on 8 January 2027 for the Friday Freedom Retreat. Here’s what we’ll explore together.</p>
+<a class="btn" href="mailto:sophie@sophiebryan.co.uk?subject=Friday%20Freedom%208%20January">Ask about availability</a></div>
+<article><div class="photo" style="--x:-38.65vw"></div><h3>Tea ceremony</h3><p>Settle in with a welcome ritual and a cup of tea.</p></article>
+<article><div class="photo" style="--x:-58.4vw"></div><h3>Gratitude &amp; grace</h3><p>Reflect on 2026 and decide what to leave behind.</p></article>
+<article><div class="photo" style="--x:-78.2vw"></div><h3>A vision for 2027</h3><p>Create a vision board inspired by Feng Shui and colour.</p></article>
 </section>
 </main>
-</body>
+<footer id="about"><div><h2>Join The Soulosophy Sessions</h2>
+<p>I’m Sophie Bryan. I host evening retreats and offer private sessions. The Soulosophy Sessions are held in Kent.</p>
+<a class="btn" href="mailto:sophie@sophiebryan.co.uk?subject=Soulosophy%20Sessions">Email Sophie</a></div></footer>
 </html>
