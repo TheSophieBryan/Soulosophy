@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en-GB">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Membership | The Soulosophy Sessions</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#fbf4ec;color:#401331;font:1.6vw/1.32 Georgia,serif}
+header,nav,section,aside,footer{display:flex;align-items:center;justify-content:space-between}
+header{padding:.6vw 3% .6vw 5%}
+img{display:block;width:23vw}
+nav{width:65vw;font-size:1.31vw}
+a{color:inherit;text-decoration:none}
+nav a:hover,[aria-current]{text-decoration:underline;text-underline-offset:.5em}
+.btn{display:inline-block;background:#004944;color:white;border:1px solid;padding:.5em 1.6em;font-weight:bold}
+.btn:hover{background:#6b2349}
+.hero,footer,#join{background:radial-gradient(ellipse,#54203e,#341629);color:#fff8f0}
+.hero,footer{position:relative;isolation:isolate;padding:2.1vw 7%}
+.hero:before,footer:before,.book,aside i{background:url(membership-reference.png) no-repeat;background-size:100vw 150vw}
+.hero:before,footer:before{content:"";position:absolute;inset:0;z-index:-1;background-position:0 -8.8vw;mask-image:linear-gradient(90deg,transparent 43%,black 49%)}
+.hero{min-height:31vw}
+.hero div{width:36vw}
+small,b{display:block;font:bold 1.3vw Arial;text-transform:uppercase;letter-spacing:.22em;color:#ebc66a}
+h1,h2,p{margin:1.15vw 0}
+h1,h2{font:italic 6.1vw/.89 Georgia;letter-spacing:-.045em}
+h2{font-size:4.6vw;line-height:1}
+h1:after,h2:after{content:"";display:block;width:5.5vw;border-top:2px solid #bf9138;margin-top:1.4vw}
+aside{padding:1.5vw 4%;background:#f7eee5}
+aside a{text-align:center;flex:1;font:bold 1.14vw Arial;letter-spacing:.17em;text-transform:uppercase}
+aside a+a{border-left:1px solid #c79e60}
+aside i{display:block;width:6vw;height:4.9vw;background-position:var(--x) -40.9vw;margin:0 auto .6vw;filter:brightness(1.15) contrast(1.15);mix-blend-mode:multiply}
+section{padding:1.5vw 0 1.5vw 5.3%}
+section div{width:29vw}
+.book{width:29.6vw;height:19.6vw;background-position:-70.4vw -52.2vw}
+ul{list-style:none;padding:0;line-height:1.9;font-size:1.5vw}
+li:before{content:"✓";color:#af802c;margin-right:.7em}
+#join{text-align:center;padding:2.3vw 5%}
+#join h2:after{display:none}
+article{background:#fbf4ec;color:#401331;padding:1.6vw 4vw;border-radius:.8vw;max-width:42vw;margin:1.7vw auto 0}
+b{color:inherit}
+strong{display:block;font:normal 5vw/1 Georgia}
+article p{border-top:1px solid #b78637;padding-top:1vw}
+article .btn{width:100%}
+#faq{padding:2vw 5.5%}
+#faq h2{font-size:4vw}
+#faq div+div{width:53vw}
+details{border-bottom:1px solid #bc9553;padding:.7vw 0}
+summary{cursor:pointer;list-style:none}
+summary:after{content:"⌄";float:right}
+details[open] summary:after{content:"−"}
+footer{padding:1vw 5% 1vw 28%;min-height:15.5vw}
+footer:before{background-position:0 -134.5vw;mask-image:linear-gradient(90deg,black 19%,transparent 26%)}
+footer div{max-width:39vw}
+@media(max-width:760px){
+body,nav,ul{font-size:16px}
+header,section,footer{display:block;padding:20px 6%}
+img{width:65vw;margin:auto}
+nav,aside{flex-wrap:wrap;gap:16px;justify-content:center;width:auto}
+nav{margin-top:14px}
+.hero{padding:30px 6% 40vw}
+.hero:before{inset:auto 0 0;height:39vw;background-size:175vw 262.5vw;background-position:right -26vw;mask-image:linear-gradient(transparent,black 25%)}
+.hero div,section div,#faq div+div,footer div{width:auto;max-width:none}
+small,b{font-size:13px}
+h1{font-size:56px}
+h2,#faq h2{font-size:38px}
+h1,h2,p{margin:16px 0}
+aside{padding:18px 0;gap:12px 0}
+aside a{flex:0 0 33%;font-size:clamp(9px,2.5vw,13px);letter-spacing:.04em}
+aside i{zoom:2.6}
+.book{zoom:2.95}
+#join,#faq,article{padding:24px 6%}
+article{max-width:420px;border-radius:8px;margin-top:22px}
+strong{font-size:62px}
+details{padding:14px 0}
+footer:before{display:none}
+}
+
+.hero:after{content:"NUTRITION";position:absolute;left:79.7vw;top:9.2vw;width:15vw;line-height:2.7vw;font-size:1.65vw;font-family:Georgia,serif;text-align:center;letter-spacing:.09em;color:#da9c63;background:linear-gradient(120deg,#321f22,#1f1119);transform:rotate(2deg);box-shadow:0 0 .35vw #23151b}
+@media(max-width:760px){
+.hero:after{left:64.47500000000001vw;top:auto;bottom:28.775vw;width:26.25vw;line-height:4.7250000000000005vw;font-size:2.8874999999999997vw}
+}
+</style>
+<header><a href="./"><img src="soulosophy-logo.png" alt="The Soulosophy Sessions"></a>
+<nav><a href="./">Home</a><a aria-current="page" href="membership.html">The membership</a><a href="./#practices">Explore the practices</a><a href="./#events">Upcoming events</a><a href="about.html">About Sophie</a><a class="btn" href="#join">Join the membership</a></nav></header>
+<main>
+<section class="hero"><div><small>The membership</small>
+<h1>Join the<br>membership</h1>
+<p>A modern membership for curious, conscious people who want to learn, practise and explore spiritual tools for everyday life.</p>
+<a class="btn" href="#join">Join the membership</a></div></section>
+<aside id="practice-icons">
+<a href="./#practices"><i style="--x:-9.2vw"></i>Tarot</a>
+<a href="./#practices"><i style="background:none;filter:none;mix-blend-mode:normal"><svg viewBox="0 0 60 49" height="100%" fill="none" stroke="#ae7c28" stroke-width="1.6" aria-hidden="true"><path d="M30 16C5 4 10 36 21 44Q25 46 30 44Q35 46 39 44C50 36 55 4 30 16ZM30 16Q30 8 24 4M30 12Q32 1 44 3Q40 12 30 12ZM19 23Q17 27 20 32"/></svg></i>Nutrition</a>
+<a href="./#practices"><i style="--x:-40.4vw"></i>Reiki</a>
+<a href="./#practices"><i style="--x:-56vw"></i>Hypnotherapy</a>
+<a href="./#practices"><i style="--x:-71.5vw"></i>Yoga</a>
+<a href="./#practices"><i style="--x:-85.8vw"></i>Crystals</a>
+</aside>
+<section><div><h2>What you get</h2><p>Time to learn with Sophie, try a guided practice and find out what fits into your everyday life.</p></div>
+<ul><li>Two workshops each month</li><li>A guided meditation</li><li>A hypnotherapy session</li><li>A three-card tarot reading</li></ul>
+<div class="book"></div></section>
+<div id="join"><small>The Soulosophy Sessions</small><h2>Monthly membership</h2>
+<article><strong>£45</strong>per month
+<p>Interested in joining? Email Sophie for the next start date and booking details.</p>
+<a class="btn" href="mailto:sophie@sophiebryan.co.uk?subject=Joining%20Soulosophy%20Sessions">Enquire about joining</a></article></div>
+<section id="faq"><div><h2>Frequently asked questions</h2><p>The key details to help you decide if The Soulosophy Sessions is right for you.</p></div>
+<div>
+<details><summary>Who is the membership for?</summary><p>Anyone curious about exploring spiritual practices in everyday life, from reading tarot to making time for meditation.</p></details>
+<details><summary>What is included each month?</summary><p>Two workshops, a meditation, a hypnotherapy session and a three-card tarot reading.</p></details>
+<details><summary>How much does it cost?</summary><p>Membership costs £45 per month.</p></details>
+<details><summary>How do I join?</summary><p>Email sophie@sophiebryan.co.uk for dates and joining instructions. Sending an enquiry doesn’t start a subscription.</p></details>
+</div></section>
+</main>
+<footer><div><h2>Join today</h2><p>Tell Sophie which practice you’re curious about and ask any questions before joining.</p></div><a class="btn" href="#join">View membership</a></footer>
+</html>
